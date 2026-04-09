@@ -7,6 +7,7 @@ st.title("My AI Chatbot 🤖")
 responses = {
     "what is ai": "AI means Artificial Intelligence 🤖",
     "who are you": "I'm your friendly chatbot!",
+    "who is ratul": "The genius developer who created me!",
     "can you help": "Of course! What do you need?",
     "are you smart": "I'm learning more every day 🧠",
     "tell me something": "You're doing great learning coding 🔥",
